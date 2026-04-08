@@ -13,3 +13,9 @@
 <footer>
 	<p>&copy; 2026 polimi. All rights reserved.</p>
 </footer>
+
+<style>
+	:global(p) {
+		color: #68c78e;
+	}
+</style>

@@ -9,8 +9,4 @@
 	h1 {
 		color: #9e6c6c;
 	}
-
-    p {
-        color: #68c78e;
-    }
 </style>
