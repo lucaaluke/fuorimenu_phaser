@@ -1,5 +1,5 @@
 <script>
-    import {onMount} from "svelte"; //funzioni che vengono eseguite in momenti precisi
+    import {untrack} from "svelte"; //funzioni che vengono eseguite in momenti precisi
 
     let size = $state(50);
     let color = $state("#ff3e00");
@@ -9,7 +9,7 @@
         const context = canvas.getContext("2d");
         context.clearRect(0, 0, canvas.width, canvas.height); //pulisce il canvas da 0,0 a width e height massimo
 
-        context.fillStyle = color;
+        context.fillStyle = untrack(() => color);
         context.fillRect(0, 0, size, size);
     });
 </script>
