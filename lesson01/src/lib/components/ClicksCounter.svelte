@@ -1,5 +1,5 @@
 <script>
-    let { initialCount: count } = $props();
+    let { initialCount: count = 0} = $props();
 
     let doubled = $derived(count * 2); //derived è come se fosse una funzione con input e output analizza tutti glie elementi di state citati nelle graffe
 </script>
