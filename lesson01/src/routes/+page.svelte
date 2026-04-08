@@ -9,6 +9,6 @@
 
 <style>
 	h1 {
-		color: #9e6c6c;
+		color: #75a4cd;
 	}
 </style>

@@ -16,6 +16,6 @@
 
 <style>
 	:global(p) {
-		color: #68c78e;
+		color: #76c932;
 	}
 </style>
