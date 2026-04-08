@@ -5,12 +5,12 @@
     let color = $state("#ff3e00");
 
     let canvas;
-    onMount(() => {
+    $effect(() => {
         const context = canvas.getContext("2d");
-    context.clearRect(0, 0, canvas.width, canvas.height); //pulisce il canvas da 0,0 a width e height massimo
+        context.clearRect(0, 0, canvas.width, canvas.height); //pulisce il canvas da 0,0 a width e height massimo
 
-    context.fillStyle = color;
-    context.fillRect(0, 0, size, size);
+        context.fillStyle = color;
+        context.fillRect(0, 0, size, size);
     });
 </script>
 
