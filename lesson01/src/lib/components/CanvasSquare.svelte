@@ -1,20 +1,23 @@
 <script>
+    import {onMount} from "svelte"; //funzioni che vengono eseguite in momenti precisi
+
     let size = $state(50);
     let color = $state("#ff3e00");
 
     let canvas;
-
-    const context = canvas.getContext("2d");
+    onMount(() => {
+        const context = canvas.getContext("2d");
     context.clearRect(0, 0, canvas.width, canvas.height); //pulisce il canvas da 0,0 a width e height massimo
 
     context.fillStyle = color;
     context.fillRect(0, 0, size, size);
+    });
 </script>
 
 <h3>Canvas Square</h3>
 
 <article>
-    <canvas bind:this{canvas} width="100" height="100"></canvas>
+    <canvas bind:this={canvas} width="100" height="100"></canvas>
 
     <nav>
         <label>
