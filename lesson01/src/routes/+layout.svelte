@@ -9,3 +9,7 @@
 </svelte:head>
 
 {@render children()}
+
+<footer>
+	<p>&copy; 2026 polimi. All rights reserved.</p>
+</footer>
