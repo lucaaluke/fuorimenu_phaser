@@ -1,5 +1,7 @@
 <script>
     let count = $state(0);
+    let doubled = count * 2;
+
     console.log('Hello World');
 </script>
 
@@ -9,6 +11,8 @@
 <button onclick={() => count++}>
     Clicks: {count}
 </button>
+
+<span>Doubled: {doubled}</span>
 
 <style>
 	h1 {
